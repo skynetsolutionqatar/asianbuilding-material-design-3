@@ -1,26 +1,167 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Asian Building Materials design system v4 + Homepage V3 extras. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-surface: #ffffff;
+  --color-surface-alt: #f6f5f4;
+  --color-surface-tint: #fdf3ea;
+  --color-surface-brand: #f37f39;
+  --color-surface-deep: #231f20;
+  --color-surface-deep-2: #2e2a2b;
+  --color-line: #ebe8e6;
+  --color-line-strong: #e3dfdc;
+  --color-line-inverse: #433d3e;
+  --color-line-deep: #3a3536;
+  --color-ink: #231f20;
+  --color-ink-muted: #5e6064;
+  --color-brand: #f37f39;
+  --color-brand-text: #b8520e;
+  --color-brand-text-hover: #8f3f0a;
+  --color-brand-text-inverse: #f9a774;
+  --color-brand-strong: #d96a26;
+  --color-brand-highlight: #fde3cf;
+  --color-action: #231f20;
+  --color-on-action: #ffffff;
+  --color-on-brand: #231f20;
+  --color-on-brand-muted: #4a3426;
+  --color-on-deep: #ffffff;
+  --color-on-deep-soft: #d9d4d1;
+  --color-on-deep-muted: #b9b4b1;
+  --color-on-deep-subtle: #8f8a87;
+  --color-success: #7fd483;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 10px 30px rgb(35 31 32 / 0.08);
+  --shadow-float: 0 24px 48px rgb(0 0 0 / 0.3);
+
+  /* Type scale (jaabservices.com scale, fluid where V3 is fluid). */
+  --text-display-hero: clamp(40px, 4.6vw, 54px);
+  --text-display-hero--line-height: 1.13;
+  --text-statement: clamp(28px, 3.6vw, 50px);
+  --text-statement--line-height: 1.27;
+  --text-display-l: clamp(34px, 4vw, 48px);
+  --text-display-l--line-height: 1.15;
+  --text-stat: 55px;
+  --text-stat--line-height: 1;
+  --text-heading-l: 32px;
+  --text-heading-l--line-height: 1.1;
+  --text-heading: 24px;
+  --text-heading--line-height: 1.2;
+  --text-lead: 18px;
+  --text-lead--line-height: 1.62;
+  --text-body: 16px;
+  --text-body--line-height: 1.62;
+  --text-small: 14px;
+  --text-small--line-height: 1.4;
+  --text-caption: 13px;
+  --text-caption--line-height: 1.5;
+  --text-label: 12px;
+  --text-label--line-height: 1.4;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "Creato Display", var(--font-onest), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-arabic: var(--font-plex-arabic), Tahoma, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-surface text-ink font-sans text-body antialiased;
+  }
+  [id] {
+    scroll-margin-top: 88px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-brand);
+    color: var(--color-on-brand);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* 1200px container, 40px gutter (20px on phones) — as V3. */
+@utility wrap {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 640px) {
+    padding-inline: 40px;
+  }
+}
+
+@utility sec {
+  padding-block: 80px;
+}
+
+/* V3 section label: "01 — Who we are". */
+@utility label {
+  font-size: var(--text-label);
+  line-height: var(--text-label--line-height);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Marker-style highlight behind statement phrases; --hl drives the draw-in. */
+@utility marker {
+  background-image: linear-gradient(var(--color-brand-highlight), var(--color-brand-highlight));
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  background-size: var(--hl, 100%) 38%;
+}
+
+/* Dot grid behind the hero. */
+@utility dot-grid {
+  background-image: radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Brand SVGs are charcoal; this turns them white for charcoal grounds. */
+@utility logo-invert {
+  filter: brightness(0) invert(1);
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

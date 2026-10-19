@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+<g fill="none" stroke="#4a4647" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M28 10 L44 16 V30 C44 40 37 47 28 50 C19 47 12 40 12 30 V16 Z"/><path d="M19 32 C 23 27 27 37 31 32 S 37 27 39 31"/></g>
+<text x="58" y="32" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" letter-spacing="0" fill="#4a4647">ThermaShield</text>
+<text x="58" y="45" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="1.2" fill="#4a4647">INSULATION</text>
+</svg>
