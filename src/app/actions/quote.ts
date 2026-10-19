@@ -1,5 +1,3 @@
-"use server";
-
 import { z } from "zod";
 import { contact } from "@/content/site";
 import { quoteSchema, type QuoteField, type QuoteState } from "@/lib/quote-schema";
