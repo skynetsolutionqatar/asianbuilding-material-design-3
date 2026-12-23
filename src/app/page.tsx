@@ -8,7 +8,7 @@ import { Statement } from "@/components/sections/Statement";
 import { Supply } from "@/components/sections/Supply";
 import { Ticker } from "@/components/sections/Ticker";
 import { Visit } from "@/components/sections/Visit";
-import { WhyAbm } from "@/components/sections/WhyAbm";
+import { WhyUs } from "@/components/sections/WhyUs";
 
 export default function Home() {
   return (
@@ -25,7 +25,7 @@ export default function Home() {
         <Ticker />
         <Statement />
         <ProductIndex />
-        <WhyAbm />
+        <WhyUs />
         <Supply />
         <Brands />
         <Visit />

@@ -75,10 +75,10 @@ export const WhatsApp = ({ size = 18, ...p }: IconProps) => (
   </svg>
 );
 
-/** The arch-with-columns motif from the ABM logo mark. */
-export const ArchMark = (p: SVGProps<SVGSVGElement>) => (
+/** The rising-towers motif from the SkyBuild logo mark. */
+export const TowerMark = (p: SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 200 240" aria-hidden="true" {...p}>
-    <path d="M20 240 V100 A80 80 0 0 1 180 100 V240" fill="none" stroke="currentColor" strokeWidth="12" />
-    <path d="M60 240V110M84 240V86M108 240V80M132 240V86M156 240V110" stroke="currentColor" strokeWidth="8" />
+    <path d="M140 234V36L192 10V234Z" fill="none" stroke="currentColor" strokeWidth="12" />
+    <path d="M8 234V150L60 124V234ZM74 234V93L126 67V234Z" fill="none" stroke="currentColor" strokeWidth="12" />
   </svg>
 );

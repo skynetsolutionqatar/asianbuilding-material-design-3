@@ -38,7 +38,7 @@ export function Visit() {
         >
           <Image
             src="/images/about-2.jpg"
-            alt="ABM showroom with large-format porcelain slabs on display racks"
+            alt="SkyBuild showroom with large-format porcelain slabs on display racks"
             fill
             sizes="(min-width: 1024px) 600px, 100vw"
             className="object-cover"

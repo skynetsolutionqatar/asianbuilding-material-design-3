@@ -102,7 +102,7 @@ export function Hero() {
           <div data-h-photo className="relative h-[380px] overflow-hidden rounded-md bg-surface-deep-2 sm:h-[500px]">
             <Image
               src="/images/hero-hero1.jpg"
-              alt="Inside the ABM warehouse: racked pallets of cement and pipe, with a forklift in the aisle"
+              alt="Inside the SkyBuild warehouse: racked pallets of cement and pipe, with a forklift in the aisle"
               fill
               priority
               sizes="(min-width: 1200px) 560px, (min-width: 768px) 50vw, 100vw"

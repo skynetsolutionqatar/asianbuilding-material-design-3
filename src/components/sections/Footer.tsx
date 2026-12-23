@@ -18,7 +18,7 @@ const columns = [
   {
     title: "Company",
     links: [
-      ["Why ABM", "#why"],
+      ["Why SkyBuild", "#why"],
       ["Trade & projects", "#supply"],
       ["Brands", "#brands"],
       ["Visit us", "#visit"],
@@ -26,7 +26,7 @@ const columns = [
   },
 ];
 
-/** Charcoal footer; the giant "asian" wordmark rises out of the floor as you arrive. */
+/** Charcoal footer; the giant "SkyBuild" wordmark rises out of the floor as you arrive. */
 export function Footer() {
   const root = useRef<HTMLElement>(null);
 
@@ -39,7 +39,7 @@ export function Footer() {
         });
         tl.from("[data-word]", { yPercent: 55, ease: "none" }).from(
           "[data-dot]",
-          { scale: 0, svgOrigin: "972 262", ease: "back.out(2)" },
+          { scale: 0, svgOrigin: "980 156", ease: "back.out(2)" },
           0.4,
         );
       });
@@ -50,18 +50,18 @@ export function Footer() {
   return (
     <footer ref={root} className="overflow-hidden bg-surface-deep text-body text-on-deep-muted">
       <div aria-hidden className="overflow-hidden px-6 pt-12">
-        <svg viewBox="0 0 1000 312" className="block h-auto w-full overflow-visible">
+        <svg viewBox="0 0 1000 236" className="block h-auto w-full overflow-visible">
           <text
             data-word
             x="0"
-            y="300"
+            y="176"
             textLength="960"
             lengthAdjust="spacingAndGlyphs"
-            className="fill-surface-deep-2 font-sans text-[400px] font-medium"
+            className="fill-surface-deep-2 font-sans text-[225px] font-medium"
           >
-            asian
+            SkyBuild
           </text>
-          <circle data-dot cx="972" cy="262" r="38" className="fill-brand" />
+          <circle data-dot cx="980" cy="156" r="20" className="fill-brand" />
         </svg>
       </div>
 
@@ -69,9 +69,9 @@ export function Footer() {
         <div className="flex flex-wrap gap-10">
           <div className="flex flex-[1.5_1_280px] flex-col gap-4">
             <Image
-              src="/brand/abm-logo-white.png"
-              alt="Asian Building Materials Co. W.L.L"
-              width={384}
+              src="/brand/skybuild-logo-white.svg"
+              alt="SkyBuild"
+              width={331}
               height={78}
               className="h-14 w-auto self-start"
             />
@@ -79,7 +79,7 @@ export function Footer() {
               Importers, wholesalers and retailers of construction, finishing and MEP materials in Qatar.
             </span>
             <span lang="ar" dir="rtl" className="self-start font-arabic text-on-deep">
-              مواد البناء الآسيوية
+              سكاي بيلد
             </span>
           </div>
 
@@ -107,7 +107,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line-deep pt-6 text-caption text-on-deep-subtle">
-          <span>© 2026 Asian Building Materials Co. W.L.L. CR No. {contact.cr}</span>
+          <span>© 2026 SkyBuild. CR No. {contact.cr}</span>
           <span className="flex gap-5">
             {["Facebook", "Instagram", "LinkedIn"].map((s) => (
               <a key={s} href="#" className="text-on-deep-muted hover:text-brand-text-inverse">

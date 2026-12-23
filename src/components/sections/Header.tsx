@@ -59,11 +59,11 @@ export function Header() {
         )}
       >
         <div className="wrap flex h-20 items-center justify-between gap-8">
-          <a href="#top" aria-label="Asian Building Materials — home" className="block shrink-0">
+          <a href="#top" aria-label="SkyBuild — home" className="block shrink-0">
             <Image
-              src="/brand/abm-logo-white.png"
-              alt="Asian Building Materials Co. W.L.L"
-              width={384}
+              src="/brand/skybuild-logo-white.svg"
+              alt="SkyBuild"
+              width={331}
               height={78}
               priority
               className="h-9 w-auto sm:h-11"
@@ -119,7 +119,7 @@ export function Header() {
         className="m-0 h-dvh max-h-none w-full max-w-none bg-surface-deep p-0 text-on-deep backdrop:bg-transparent open:flex open:flex-col"
       >
         <div className="wrap flex h-20 shrink-0 items-center justify-between">
-          <Image src="/brand/abm-logo-white.png" alt="" width={384} height={78} className="h-9 w-auto" />
+          <Image src="/brand/skybuild-logo-white.svg" alt="" width={331} height={78} className="h-9 w-auto" />
           <button
             type="button"
             onClick={closeMenu}

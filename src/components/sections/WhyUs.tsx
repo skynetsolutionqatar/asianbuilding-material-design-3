@@ -9,8 +9,8 @@ import { gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
 
 const tile = "flex flex-col justify-between rounded-xl p-7 sm:p-9 min-h-[240px]";
 
-/** "03 — Why ABM": the bento from V3. Tiles settle in from a slight scale. */
-export function WhyAbm() {
+/** "03 — Why SkyBuild": the bento from V3. Tiles settle in from a slight scale. */
+export function WhyUs() {
   const root = useRef<HTMLElement>(null);
 
   useGSAP(
@@ -45,7 +45,7 @@ export function WhyAbm() {
     <section ref={root} id="why" className="sec bg-surface-alt">
       <div className="wrap flex flex-col gap-12">
         <SectionHead
-          label="03 — Why ABM"
+          label="03 — Why SkyBuild"
           title={
             <>
               Four reasons the trade

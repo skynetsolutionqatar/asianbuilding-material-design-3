@@ -7,8 +7,8 @@ export const contact = {
   phone: "+974 4411 2233",
   phoneHref: "tel:+97444112233",
   whatsappHref: "https://wa.me/97455112233",
-  email: "sales@asianbm.qa",
-  emailHref: "mailto:sales@asianbm.qa",
+  email: "sales@skybuild.qa",
+  emailHref: "mailto:sales@skybuild.qa",
   address: "Street 24, Industrial Area, Doha",
   hours: "Sat–Thu 7:00 – 19:00",
   mapsHref: "https://maps.google.com/?q=Industrial+Area+Doha",
@@ -17,7 +17,7 @@ export const contact = {
 
 export const nav = [
   { label: "Products", href: "#index" },
-  { label: "Why ABM", href: "#why" },
+  { label: "Why SkyBuild", href: "#why" },
   { label: "Trade & projects", href: "#supply" },
   { label: "Brands", href: "#brands" },
   { label: "Visit us", href: "#visit" },
@@ -27,7 +27,7 @@ export const hero = {
   eyebrow: "Building materials trading · Doha, Qatar",
   title: "Build with what",
   accent: "Qatar trusts.",
-  lead: "Asian Building Materials imports, stocks and supplies genuine construction, finishing and MEP materials — wholesale to the trade, retail to everyone, delivered across Qatar.",
+  lead: "SkyBuild imports, stocks and supplies genuine construction, finishing and MEP materials — wholesale to the trade, retail to everyone, delivered across Qatar.",
   checks: ["Genuine, certified brands", "Ready stock in Doha", "Trade accounts & credit"],
   stats: [
     { value: "3,500", label: "Products in stock" },
@@ -70,7 +70,7 @@ export const supplyModes = [
 ];
 
 export const supplyPhotos = [
-  { src: "/images/supply-1.jpg", alt: "Flatbed trailer loaded with pallets of blocks and cement in the ABM yard" },
+  { src: "/images/supply-1.jpg", alt: "Flatbed trailer loaded with pallets of blocks and cement in the SkyBuild yard" },
   { src: "/images/supply-2.jpg", alt: "Crew in PPE unloading bricks from a delivery truck at a building site" },
   { src: "/images/supply-3.jpg", alt: "Aerial view of container stacks and gantry cranes at Hamad Port" },
 ];

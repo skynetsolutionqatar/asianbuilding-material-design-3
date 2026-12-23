@@ -2,7 +2,7 @@
 
 import { useActionState, useRef } from "react";
 import { submitQuote } from "@/app/actions/quote";
-import { ArchMark, ArrowUpRight, Check, WhatsApp } from "@/components/icons";
+import { TowerMark, ArrowUpRight, Check, WhatsApp } from "@/components/icons";
 import { Reveal } from "@/components/motion/Reveal";
 import { contact, customerTypes } from "@/content/site";
 import type { QuoteField, QuoteState } from "@/lib/quote-schema";
@@ -43,7 +43,7 @@ export function Quote() {
 
   return (
     <section ref={root} id="quote" className="relative overflow-hidden bg-surface-brand text-on-brand">
-      <ArchMark
+      <TowerMark
         data-arch-mark
         className="pointer-events-none absolute -top-10 -right-16 h-[504px] w-[420px] text-ink opacity-[.16]"
       />
