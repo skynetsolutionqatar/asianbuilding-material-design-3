@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useRef } from "react";
 import { Check } from "@/components/icons";
 import { CountUp } from "@/components/motion/CountUp";
@@ -101,7 +102,7 @@ export function Hero() {
           <div data-h-block aria-hidden className="absolute top-0 right-0 h-[70%] w-[62%] rounded-md bg-brand" />
           <div data-h-photo className="relative h-[380px] overflow-hidden rounded-md bg-surface-deep-2 sm:h-[500px]">
             <Image
-              src="/images/hero-hero1.jpg"
+              src={asset("/images/hero-hero1.jpg")}
               alt="Inside the SkyBuild warehouse: racked pallets of cement and pipe, with a forklift in the aisle"
               fill
               priority
@@ -150,7 +151,7 @@ export function Hero() {
           <ul data-h-logos className="m-0 grid flex-[1_1_600px] list-none grid-cols-[repeat(auto-fit,minmax(120px,1fr))] gap-3 p-0">
             {brands.slice(0, 6).map((b) => (
               <li key={b.slug} className="grid h-[52px] place-items-center rounded-[10px] border border-white/12 px-3">
-                <Image src={b.src} alt={b.name} width={220} height={60} className="logo-invert h-7 w-auto opacity-70" />
+                <Image src={asset(b.src)} alt={b.name} width={220} height={60} className="logo-invert h-7 w-auto opacity-70" />
               </li>
             ))}
           </ul>

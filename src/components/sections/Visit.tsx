@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useRef } from "react";
 import { Reveal } from "@/components/motion/Reveal";
 import { Button } from "@/components/ui/Button";
@@ -37,7 +38,7 @@ export function Visit() {
           className="relative min-h-[360px] flex-[1.2_1_480px] overflow-hidden rounded-tr-[160px] sm:min-h-[480px] sm:rounded-tr-[240px]"
         >
           <Image
-            src="/images/about-2.jpg"
+            src={asset("/images/about-2.jpg")}
             alt="SkyBuild showroom with large-format porcelain slabs on display racks"
             fill
             sizes="(min-width: 1024px) 600px, 100vw"

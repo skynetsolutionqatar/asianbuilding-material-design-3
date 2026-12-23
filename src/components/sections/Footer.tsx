@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useRef } from "react";
 import { contact } from "@/content/site";
 import { gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
@@ -69,7 +70,7 @@ export function Footer() {
         <div className="flex flex-wrap gap-10">
           <div className="flex flex-[1.5_1_280px] flex-col gap-4">
             <Image
-              src="/brand/skybuild-logo-white.svg"
+              src={asset("/brand/skybuild-logo-white.svg")}
               alt="SkyBuild"
               width={331}
               height={78}

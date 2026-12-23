@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useEffect, useRef, useState } from "react";
 import { useLenis } from "lenis/react";
 import { ArrowUpRight, Close, Menu } from "@/components/icons";
@@ -61,7 +62,7 @@ export function Header() {
         <div className="wrap flex h-20 items-center justify-between gap-8">
           <a href="#top" aria-label="SkyBuild — home" className="block shrink-0">
             <Image
-              src="/brand/skybuild-logo-white.svg"
+              src={asset("/brand/skybuild-logo-white.svg")}
               alt="SkyBuild"
               width={331}
               height={78}
@@ -119,7 +120,7 @@ export function Header() {
         className="m-0 h-dvh max-h-none w-full max-w-none bg-surface-deep p-0 text-on-deep backdrop:bg-transparent open:flex open:flex-col"
       >
         <div className="wrap flex h-20 shrink-0 items-center justify-between">
-          <Image src="/brand/skybuild-logo-white.svg" alt="" width={331} height={78} className="h-9 w-auto" />
+          <Image src={asset("/brand/skybuild-logo-white.svg")} alt="" width={331} height={78} className="h-9 w-auto" />
           <button
             type="button"
             onClick={closeMenu}

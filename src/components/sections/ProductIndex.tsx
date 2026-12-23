@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useRef, useState } from "react";
 import { ArrowDown, ArrowRight } from "@/components/icons";
 import { SectionHead } from "@/components/ui/SectionHead";
@@ -72,7 +73,7 @@ export function ProductIndex() {
           {categories.map((c, i) => (
             <Image
               key={c.name}
-              src={c.image}
+              src={asset(c.image)}
               alt=""
               fill
               sizes="280px"

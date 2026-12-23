@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useRef } from "react";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { supplyModes, supplyPhotos } from "@/content/site";
@@ -98,7 +99,7 @@ export function Supply() {
           {supplyPhotos.map((p) => (
             <div key={p.src} data-sphoto className="relative h-[260px] overflow-hidden rounded-lg">
               <Image
-                src={p.src}
+                src={asset(p.src)}
                 alt={p.alt}
                 fill
                 sizes="(min-width: 640px) 33vw, 100vw"

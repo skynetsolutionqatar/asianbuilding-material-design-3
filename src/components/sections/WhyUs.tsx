@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { useRef } from "react";
 import { CountUp } from "@/components/motion/CountUp";
 import { SectionHead } from "@/components/ui/SectionHead";
@@ -71,7 +72,7 @@ export function WhyUs() {
 
           <div data-tile data-tile-photo className="relative min-h-[240px] overflow-hidden rounded-xl">
             <Image
-              src="/images/product-cement.jpg"
+              src={asset("/images/product-cement.jpg")}
               alt="Pallet of Portland cement bags, shrink-wrapped and ready to load"
               fill
               sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw"

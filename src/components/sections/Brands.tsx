@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/asset";
 import { Reveal } from "@/components/motion/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { brands } from "@/content/site";
@@ -37,7 +38,7 @@ export function Brands() {
               className="group grid h-[120px] place-items-center border-r border-b border-line-inverse px-6 transition-colors duration-300 hover:bg-surface-deep-2"
             >
               <Image
-                src={b.src}
+                src={asset(b.src)}
                 alt={b.name}
                 width={220}
                 height={60}
